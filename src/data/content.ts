@@ -413,9 +413,9 @@ export const CONTENT = {
       subtitle: "Morning R&D Briefing",
       plates: [
         { id: "js-1", plateNumber: "PLATE I.1", title: "Jairosoft Office", caption: "Exterior view of the Jairosoft building upon arrival.", src: "/assets/jai2.jpeg" },
-        { id: "js-2", plateNumber: "PLATE I.2", title: "Before Heading In", caption: "Morning Briefing Session", src: "/assets/jai5.jpeg" },
+        { id: "js-2", plateNumber: "PLATE I.2", title: "Before Heading In", caption: "Morning Briefing Session", src: "/assets/Jai5.jpeg" },
         { id: "js-3", plateNumber: "PLATE I.3", title: "Session with the CEO", caption: "Mr. Ramon Aseniero, CEO of Jairosoft, speaking during the session.", src: "/assets/Jaii.jpg" },
-        { id: "js-4", plateNumber: "PLATE I.4", title: "After the Visit", caption: "Photo with friends outside the Jairosoft building after the tour.", src: "/assets/jai1.jpg" },
+        { id: "js-4", plateNumber: "PLATE I.4", title: "After the Visit", caption: "Photo with friends outside the Jairosoft building after the tour.", src: "/assets/Jai1.jpg" },
       ],
     },
     {
@@ -449,7 +449,7 @@ export const CONTENT = {
       subtitle: "Smart-City Command",
       plates: [
         { id: "psso-1", plateNumber: "PLATE IV.1", title: "PSSO Command Entrance", caption: "Final institutional stop at the Public Safety & Security Office in Matina.", src: "/assets/Psso3.jpg" },
-        { id: "psso-2", plateNumber: "PLATE IV.2", title: "City-Wide CCTV Operations", caption: "Briefing on 24/7 corridor monitoring and rapid civic coordination.", src: "/assets/PSSOo.jpg" },
+        { id: "psso-2", plateNumber: "PLATE IV.2", title: "City-Wide CCTV Operations", caption: "Briefing on 24/7 corridor monitoring and rapid civic coordination.", src: "/assets/PSSOO.jpg" },
         { id: "psso-3", plateNumber: "PLATE IV.3", title: "Smart-City Safety Briefing", caption: "Understanding how human judgment and urban systems work together.", src: "/assets/Psso2.jpg" },
         { id: "psso-4", plateNumber: "PLATE IV.4", title: "Closing Institutional Record", caption: "Final delegation photograph at PSSO before returning to HCDC.", src: "/assets/Psso1.jpg" },
       ],
@@ -474,7 +474,7 @@ export const CONTENT = {
       isTilted: true,
       plates: [
         { id: "otr-1", plateNumber: "PLATE VI.1", title: "Midday Break at SM Lanang", caption: "Lunch interlude at Buffet 101 between morning and afternoon visits.", src: "/assets/Others2.jpeg" },
-        { id: "otr-2", plateNumber: "PLATE VI.2", title: "Midday Break at SM Lanang", caption: "Posing as if we’re models for an educational tour T‑shirt.", src: "/assets/Others4.jpg" },
+        { id: "otr-2", plateNumber: "PLATE VI.2", title: "Midday Break at SM Lanang", caption: "Posing as if we’re models for an educational tour T‑shirt.", src: "/assets/others4.jpg" },
         { id: "otr-3", plateNumber: "PLATE VI.3", title: "Jairosoft Blooper", caption: "First company down… or are we?", src: "/assets/Others.jpg" },
         { id: "otr-4", plateNumber: "PLATE VI.4", title: "Return to Campus", caption: "Eating lunch with hios dinner", src: "/assets/others1.jpeg" },
       ],
