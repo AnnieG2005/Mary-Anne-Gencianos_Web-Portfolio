@@ -1,0 +1,6 @@
+{
+  "name": "The Expedition Archive — Mary Anne Gencianos",
+  "description": "Educational Tour Portfolio of Mary Anne Gencianos (ADV 103 · CET-BSIT, Holy Cross of Davao College) documenting the November 25, 2026 Davao Day Tour as a museum-style digital archive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
